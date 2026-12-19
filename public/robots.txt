@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ejotech.vercel.app/sitemap.xml
+Sitemap: https://ejotech.ineshomefinder.com/sitemap.xml
